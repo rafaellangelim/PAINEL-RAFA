@@ -1,21 +1,27 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "29/11/2026, 19:14 (horário de Brasília)",
+  "precisa": [
+    "Decidir compra da passagem Brasília → São Paulo (10–13/02, ida e volta): preço caiu para R$ 497 (antes R$ 587), Gol 06:25. [Fonte: Google Flights (Gmail) | Área: Social/lazer | Prazo: o quanto antes, preço oscila | Prioridade: média]",
+    "Fechar a comparação de passagens: as janelas de acompanhamento LATAM Pass, Smiles, Azul, Esfera, Livelo, GOL e Black Friday terminam amanhã, 30/11. [Fonte: Google Calendar | Área: Social/lazer | Prazo: 30/11 | Prioridade: média]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Plantão Bucomaxilo (23–29/11) termina hoje. [Fonte: Google Calendar | Área: Fellow/CTBMF | Informativo]",
+    "Google Flights: o trecho Rio de Janeiro → São Paulo (10–13/02) subiu para R$ 1.645 (antes R$ 1.308). [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "Pix de R$ 1.422,44 da conta XP para a Angelim Odontologia, feito em 27/11. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "Alerta de segurança do Google: o app Instinct recebeu acesso à conta em 27/11. Se não reconhecer, revogue o acesso. [Fonte: Gmail | Informativo]",
+    "Próximo compromisso pessoal: Terapia na terça, 01/12, das 11:00 às 12:00. [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia inteiro - Plantão Bucomaxilo, último dia (23–29/11) [Fellow/CTBMF]",
+    "Dia inteiro - Acompanhar passagens (LATAM Pass, Smiles, Azul, Esfera, Livelo, GOL, Black Friday), até 30/11 [Social/lazer]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 3,
+    "Fellow/CTBMF": 1
   }
 }
