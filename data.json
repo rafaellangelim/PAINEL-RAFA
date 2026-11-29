@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "29/11/2026, 13:15 (horário de Brasília)",
+  "precisa": [
+    "Decidir passagens Brasília → São Paulo (10–13/fev): Google Flights mostra queda para R$ 497 ida e volta (Gol, era R$ 587). As janelas de acompanhamento LATAM Pass, Smiles, Azul, Esfera, Livelo, GOL e Black Friday terminam amanhã (30/11). Obs.: o trecho Rio → São Paulo subiu para R$ 1.645. [Fonte: Gmail (Google Flights) + Google Calendar | Área: Social/lazer | Prazo: 30/11 | Prioridade: ALTA]",
+    "Conferir alerta de segurança do Google: o app \"Instinct\" ganhou acesso a dados da sua Conta Google em 27/11. Se não foi você, revogue o acesso em myaccount.google.com. [Fonte: Gmail (Google) | Área: Financeiro pessoal / segurança da conta | Prazo: o quanto antes | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Hotmart - Escola de Cirurgia Estética Facial (Bucomax): a primeira cobrança no cartão falhou, mas a compra foi aprovada e o acesso gratuito à Comunidade Bucomax AMPLIADA já chegou. [Fonte: Gmail (Hotmart) | Área: Fellow/CTBMF | Informativo]",
+    "Plantão de Bucomaxilo (23 a 29/11) termina hoje. [Fonte: Google Calendar | Área: Fellow/CTBMF | Informativo]",
+    "Próximo compromisso pessoal: TERAPIA na terça, 01/12, das 11h às 12h. [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo]",
+    "Extratos e transações do C6 Bank e um Pix da XP chegaram no período, sem pendência indicada. Confirme se são da conta pessoal. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Plantão Bucomaxilo (último dia, período de 23 a 29/11) [Fellow/CTBMF]",
+    "Dia todo - Lembretes para acompanhar passagens (LATAM Pass, Smiles, Azul, Esfera, Livelo, GOL, Black Friday), todos até 30/11 [Social/lazer]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
