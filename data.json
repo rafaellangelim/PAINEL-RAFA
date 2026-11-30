@@ -1,21 +1,27 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "30/11/2026, 13:20 (horário de Brasília)",
+  "precisa": [
+    "Decidir compra do voo Brasília → São Paulo (10–13/fev, ida e volta): preço caiu para R$ 439 (era R$ 497), Gol 06:25. Hoje é o último dia das janelas de promoção de milhas/Black Friday na agenda (LATAM Pass, Smiles, Azul, Esfera, Livelo, GOL). [Fonte: Google Flights + Google Calendar | Área: Social/lazer | Prazo: hoje, 30/11 | Prioridade: Alta]",
+    "Voo Rio de Janeiro → São Paulo (10–13/fev) subiu para R$ 1.645 (era R$ 1.308). Avaliar se ainda faz sentido monitorar ou se compra a rota por Brasília. [Fonte: Google Flights | Área: Social/lazer | Prazo: hoje, 30/11 | Prioridade: Média]",
+    "Terapia amanhã, 01/12, das 11h às 12h. Reservar o horário. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 01/12 | Prioridade: Média]",
+    "Conferir o alerta de segurança do Google: o app 'Instinct' recebeu acesso à sua conta em 27/11. Se não foi você que autorizou, remova o acesso. [Fonte: Gmail - Google | Área: Financeiro pessoal (segurança de contas) | Prazo: esta semana | Prioridade: Média]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Hotmart: a compra da 'Escola de Cirurgia Estética Facial - Bucomax' foi aprovada em 26/11 e o curso já está liberado. A primeira tentativa de débito no cartão falhou, mas a segunda passou. [Fonte: Hotmart | Área: Fellow/CTBMF | Informativo]",
+    "Google Pay: um novo cartão foi adicionado à carteira. [Fonte: Gmail - Google Pay | Área: Financeiro pessoal | Informativo]",
+    "Zigo faz 3 meses no sábado, 05/12. [Fonte: Google Calendar | Área: Pet/filhote | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo: último dia para acompanhar promoções de passagens (LATAM Pass, Smiles, Azul, Esfera, Livelo, GOL, Black Friday) [Social/lazer]",
+    "Amanhã 01/12, 11:00–12:00: Terapia [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 1
   }
 }
