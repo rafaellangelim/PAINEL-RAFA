@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "30/11/2026 (horário de Brasília)",
+  "precisa": [
+    "Conferir o alerta de segurança do Google: o app \"Instinct\" recebeu acesso à sua Conta Google em 27/11. Se não foi você, remova o acesso em myaccount.google.com > Segurança. [Fonte: Gmail (Google) | Área: Conta pessoal | Prazo: hoje | Prioridade: ALTA]",
+    "Passagem Brasília–São Paulo (10–13/fev, ida e volta): o Google Flights avisou que caiu para R$ 439 pela Gol (antes R$ 497). Os lembretes de acompanhar passagens (LATAM, Smiles, Azul, Esfera, Livelo, GOL e Black Friday) terminam hoje. Decida se vai comprar. [Fonte: Gmail + Agenda | Área: Social/lazer | Prazo: 30/11 | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Hotmart - Escola de Cirurgia Estética Facial (Bucomax): o cartão foi recusado em 26/11, mas a compra foi aprovada logo em seguida e o acesso já está liberado. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Hotmart - você ganhou acesso gratuito à Comunidade Bucomax AMPLIADA. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Circle.so (Bucomax) - presença confirmada na CIRURGIA AO VIVO de Frontoplastia Feminizadora. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "C6 Bank (extratos e detalhes de transações) e XP (Pix realizado): avisos de rotina, sem ação necessária. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Últimos dias dos lembretes para acompanhar passagens (LATAM, Smiles, Azul, Esfera, Livelo, GOL e Black Friday) [Social/lazer]",
+    "Amanhã (01/12), 11:00–12:00 - TERAPIA [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 3
   }
 }
