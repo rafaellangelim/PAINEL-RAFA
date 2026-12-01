@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "01/12/2026, 07:15 (horário de Brasília)",
+  "precisa": [
+    "Decidir sobre a passagem Rio de Janeiro → São Paulo (ida 10/02, volta 13/02/2027) monitorada no Google Voos: preço oscilando (últimos alertas entre R$ 1.308 e R$ 1.791; hoje ~R$ 1.558). [Fonte: Gmail - Google Voos | Área: Social/lazer | Prazo: sem prazo fixo, antes de nova alta | Prioridade: média]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Inscrição no curso CTRead - Facial Bones (AO Foundation) concluída em 30/11 - cadastro e pedido confirmados. [Fonte: Gmail - AO Foundation | Área: Fellow/CTBMF | Informativo]",
+    "Compra da Escola de Cirurgia Estética Facial - Bucomax aprovada na Hotmart, com acesso gratuito à Comunidade Bucomax Ampliada. [Fonte: Gmail - Hotmart | Área: Fellow/CTBMF | Informativo - o rascunho antigo de 01/10 sobre falha de pagamento BUCOMAX provavelmente está desatualizado e pode ser descartado]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "11:00–12:00 - Terapia [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
     "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
