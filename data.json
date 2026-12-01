@@ -1,21 +1,34 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "01/12/2026, 13:15 (horário de Brasília)",
+  "precisa": [
+    "Organizar a ida ao 29º módulo do IOA CTBMF (Brasília, 02 a 05/12). Começa amanhã, 02/12, às 08:30 com Fraturas alvéolo-dentárias (teórica) e, à tarde, hands-on de bloqueio maxilo-mandibular. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 02/12 08:30 | Prioridade: ALTA]",
+    "Resolver choques de horário: em 02/12 o bloqueio 'Indisponível' das 15:30 às 17:30 cai no meio do hands-on do IOA (14h–18h); em 04/12 a clínica de cirurgia oral do IOA (14h–18h) cai em cima de compromissos já marcados na agenda. Decidir o que manter ou remanejar. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: até 03/12 | Prioridade: ALTA]",
+    "TERAPIA: lembrete do Todoist com prioridade P1 e data de 21/04 ainda aberto. Marcar ou confirmar a sessão, ou concluir a tarefa no Todoist. [Fonte: Gmail/Todoist | Área: Saúde e bem-estar | Prazo: hoje | Prioridade: MÉDIA-ALTA]",
+    "Voos monitorados para São Paulo (ida 10/02, volta 13/02) ficaram mais caros: Brasília–SP de R$ 439 para R$ 613; Rio–SP de R$ 1.558 para R$ 1.791. Decidir se compra agora ou continua monitorando. [Fonte: Gmail/Google Voos | Área: Social/lazer | Prazo: sem data, preço subindo | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Hotmart: o débito da 'Escola de Cirurgia Estética Facial - Bucomax' falhou em 26/11, mas a compra foi aprovada minutos depois e o acesso está liberado. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "AO Foundation: cadastro confirmado e inscrição gratuita (CHF 0,00) no CTRead - Facial Bones concluída em 30/11, pedido nº 10678289. O curso já está disponível. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF: newsletter com os próximos eventos e cursos avançados (o primeiro em 17/06/2027). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Zigo faz 3 meses no sábado, 05/12 🐶 [Fonte: Google Calendar | Área: Pet/filhote | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Hoje (01/12): sem compromissos pessoais no calendário.",
+    "Amanhã (02/12): 08:30–12:00 IOA CTBMF Fraturas alvéolo-dentárias (teórica); 14:00–18:00 hands-on de bloqueio e fixação maxilo-mandibular, IOA Brasília [Fellow/CTBMF]",
+    "03/12: 08:30–12:00 Atendimento inicial ao trauma de face; 14:00–18:00 Classificação e diagnóstico das fraturas faciais, IOA Brasília [Fellow/CTBMF]",
+    "04/12: 08:30–18:00 clínica de cirurgia oral do IOA (prática, manhã e tarde) [Fellow/CTBMF]",
+    "05/12: 08:30–12:00 Seminários CTBMF on-line [Fellow/CTBMF] · aniversário de 3 meses do Zigo [Pet/filhote]"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Nenhum rascunho novo nesta varredura: nenhum e-mail pessoal pede resposta.",
+    "Atenção: há um rascunho antigo de 01/10, não enviado, para Rafael (BUCOMAX) sobre falha na cobrança de R$ 98,00. Deve estar desatualizado, porque a compra Bucomax foi aprovada em 26/11. Se for o caso, apague."
+  ],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
+    "Pet/filhote": 1,
     "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 5
   }
 }
