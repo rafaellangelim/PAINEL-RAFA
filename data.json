@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "01/12/2026, 19:15 (horário de Brasília)",
+  "precisa": [
+    "Compra do curso \"Escola de Cirurgia Estética Facial - Bucomax\" (Hotmart, R$ 1.176,00) CANCELADA por falha no débito do cartão (26/11) - refazer com outro cartão/boleto ou liberar com o banco, se ainda quiser o curso. [Fonte: Gmail/Hotmart | Área: Fellow/CTBMF | Prazo: o quanto antes | Prioridade: ALTA]",
+    "IOA CTBMF amanhã (02/12): teórica 08:30–12:00 + hands on de bloqueio e fixação maxilo-mandibular 14:00–18:00, no IOA Brasília. Atenção: a avaliação das 10h e o bloqueio 'Indisponível' 15:30–17:30 coincidem com as aulas. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 02/12 | Prioridade: ALTA]",
+    "Lembrete do Todoist: TERAPIA - confirmar ou agendar a sessão. [Fonte: Gmail/Todoist | Área: Saúde e bem-estar | Prazo: 01/12 | Prioridade: MÉDIA]",
+    "Voo monitorado BSB→SP (10–13/fev, ida e volta) caiu para R$ 439 (antes R$ 497) - decidir se compra. [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo (preço pode subir) | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "AO Foundation: inscrição no CTRead - Facial Bones concluída (30/11). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF: newsletter com próximos eventos e cursos avançados (o próximo é em 17/06/2027). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Saúde Service: horário de atendimento alterado em 03/12 por causa da confraternização da empresa. [Fonte: Gmail | Área: Saúde e bem-estar | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Hoje (01/12): nenhum compromisso pessoal restante na agenda.",
+    "Amanhã (02/12) 08:30–12:00 - IOA CTBMF: Fraturas alvéolo-dentárias e métodos de fixação (teórica) - IOA Brasília [Fellow/CTBMF]",
+    "Amanhã (02/12) 14:00–18:00 - IOA CTBMF: Hands on de bloqueio e fixação maxilo-mandibular (prática) - IOA Brasília [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
     "Pet/filhote": 0,
     "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 4
   }
 }
