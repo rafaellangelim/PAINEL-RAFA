@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "03/12/2026, 13:15 (horário de Brasília)",
+  "precisa": [
+    "Confirmar pagamento da fatura do cartão C6 Bank: o aviso \"Sua fatura vence hoje\" chegou em 01/12 e segue não lido. Se não pagou, regularize hoje pelo app para evitar juros. [Fonte: Gmail (C6 Bank) | Área: Financeiro pessoal | Prazo: vencida em 01/12 | Prioridade: ALTA]",
+    "Preparar-se para o 29º módulo IOA CTBMF: amanhã (04/12) clínica de cirurgia oral prática, das 8:30 às 12:00 e das 14:00 às 18:00, na Clínica IOA Brasília; sábado (05/12) seminários on-line das 8:30 às 12:00. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 04/12 | Prioridade: ALTA]",
+    "Terapia na terça, 08/12, das 11:00 às 12:00. Há também um lembrete \"TERAPIA\" do Todoist, aberto desde 21/04, que vale fechar ou reagendar. [Fonte: Google Calendar + Gmail (Todoist) | Área: Saúde e bem-estar | Prazo: 08/12 | Prioridade: MÉDIA]",
+    "Zigo faz 3 meses no sábado (05/12): conferir a carteira de vacinação e o vermífugo dessa idade com o veterinário. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 05/12 | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "AO Foundation: códigos de login e verificação de e-mail (30/11 e 01/12). O acesso já foi feito, sem ação necessária. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF \"Upcoming events\": newsletter com os cursos avançados de 2027 (próximo em 17/06/2027). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Google Voos: os preços monitorados para São Paulo mudaram. Vale olhar se a viagem estiver nos planos. [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "C6 Bank: avisos de transações no cartão em 30/11, 01/12 e 02/12. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–12:00 - IOA CTBMF: Atendimento inicial ao traumatismo de face (teórica, presencial, IOA Brasília) [Fellow/CTBMF]",
+    "14:00–18:00 - IOA CTBMF: Classificação e diagnóstico das fraturas faciais (teórica, presencial, IOA Brasília) [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 3
   }
 }
