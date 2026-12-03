@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "03/12/2026, 19:15 (horário de Brasília)",
+  "precisa": [
+    "Confirmar pagamento da fatura do cartão de crédito pessoal C6 Bank: venceu em 01/12 e o aviso segue não lido. Se não pagou, pagar ou parcelar pelo app. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: vencido (01/12) | Prioridade: ALTA]",
+    "Módulo IOA CTBMF amanhã (sex 04/12): Clínica de cirurgia oral prática, 08:30–12:00 e 14:00–18:00, na Clínica IOA Brasília. Levar o material e conferir a logística. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 04/12 08:30 | Prioridade: ALTA]",
+    "Tarefa TERAPIA aberta no Todoist, com data original de 21/04/2026 e lembrete de novo em 01/12: agendar ou retomar a terapia, ou reprogramar/concluir a tarefa. [Fonte: Gmail/Todoist | Área: Saúde e bem-estar | Prazo: atrasada | Prioridade: MÉDIA]",
+    "Voo monitorado Rio de Janeiro → São Paulo, ida e volta de 10/02 a 13/02: o preço caiu de R$ 1.791 para R$ 1.618. Decidir se compra agora. [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo fixo (preço variável) | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Aulas teóricas do 29º módulo IOA CTBMF de hoje (03/12): Atendimento inicial ao traumatismo de face (08:30–12:00) e Classificação e diagnóstico das fraturas faciais (14:00–18:00), já concluídas. [Fonte: Google Calendar | Área: Fellow/CTBMF | Informativo]",
+    "Newsletter AO CMF \"Upcoming events\", com a agenda de cursos avançados (próximo em 17/06/2027). [Fonte: Gmail/AO Foundation | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–12:00 - IOA CTBMF: Atendimento inicial ao traumatismo de face (teórica), na IOA Brasília [Fellow/CTBMF]",
+    "14:00–18:00 - IOA CTBMF: Classificação e diagnóstico das fraturas faciais (teórica), na IOA Brasília [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 3
   }
 }
