@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "04/12/2026, 07:15 (horário de Brasília)",
+  "precisa": [
+    "Confirmar se a fatura do cartão de crédito C6 Bank foi paga. Vencia em 01/12 e o e-mail segue não lido; se não foi, pagar ou parcelar pelo app. [Fonte: Gmail (C6 Bank) | Área: Financeiro pessoal | Prazo: vencida desde 01/12 | Prioridade: ALTA]",
+    "Suspender as lentes de contato antes da consulta oftalmológica de 11/12: rígida a partir de sáb 06/12, gelatinosa a partir de qua 09/12. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 06/12 (rígida) / 09/12 (gelatinosa) | Prioridade: ALTA]",
+    "Voo monitorado Rio de Janeiro → São Paulo (10–13/02/2027) caiu para R$ 1.618 (era R$ 1.791). Decidir se compra agora. [Fonte: Gmail (Google Flights) | Área: Social/lazer | Prazo: sem prazo, o preço pode mudar | Prioridade: MÉDIA]",
+    "Lembrete do Todoist \"TERAPIA\" está pendente desde 21/04 e continua disparando. Marcar como concluído ou ajustar a recorrência (a próxima sessão está na agenda em 08/12, às 11h). [Fonte: Gmail (Todoist) | Área: Saúde e bem-estar | Prazo: sem prazo | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "AO CMF: newsletter \"Upcoming events\" com cursos avançados (próximo destaque em 17/06/2027). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Zigo faz 3 meses amanhã (05/12). [Fonte: Google Calendar | Área: Pet/filhote | Informativo]",
+    "Show Vintage Culture na quinta 11/12, às 22h. [Fonte: Google Calendar | Área: Social/lazer | Informativo]",
+    "Próximos dias: Seminários CTBMF on-line no sáb 05/12 (8h30–12h), Terapia na ter 08/12 (11h–12h) e Consulta oftalmológica com o Dr. Rodrigo Yoshimoto no HOB L2 Sul na sex 11/12 (8h). [Fonte: Google Calendar | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–12:00 - IOA CTBMF: Clínica de cirurgia oral, aula prática da manhã (Clínica IOA, Brasília) [Fellow/CTBMF]",
+    "14:00–18:00 - IOA CTBMF: Clínica de cirurgia oral, aula prática da tarde (Clínica IOA, Brasília) [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 1,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 3
   }
 }
