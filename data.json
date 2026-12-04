@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "04/12/2026, 19:15 (horário de Brasília)",
+  "precisa": [
+    "Confirmar se a fatura do cartão de crédito C6 (pessoal) foi paga - venceu em 01/12; se não, pagar ou parcelar pelo app e considerar débito automático. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: vencida (01/12) | Prioridade: ALTA]",
+    "Zigo faz 3 meses amanhã (05/12) - conferir carteira de vacinação/vermifugação da fase de filhote e agendar veterinário se houver dose pendente. [Fonte: Google Agenda | Área: Pet/filhote | Prazo: 05/12 | Prioridade: MÉDIA]",
+    "Preparar-se para os Seminários CTBMF on-line do IOA amanhã (05/12, 08:30–12:00) - 29º módulo. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 05/12 08:30 | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "IOA CTBMF - Clínica de cirurgia oral, prática presencial (manhã 08:30–12:00 e tarde 14:00–18:00) realizada hoje. [Fonte: Google Agenda | Área: Fellow/CTBMF | Informativo]",
+    "Google Flights: voo monitorado Rio de Janeiro → São Paulo (10/02 a 13/02) caiu de R$ 1.791 para R$ 1.618. [Fonte: Gmail | Área: Social/lazer | Informativo - avaliar compra se a viagem estiver confirmada]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–12:00 - IOA CTBMF: Clínica de cirurgia oral (prática, manhã) - Clínica IOA, Brasília [Fellow/CTBMF] - concluído",
+    "14:00–18:00 - IOA CTBMF: Clínica de cirurgia oral (prática, tarde) - Clínica IOA, Brasília [Fellow/CTBMF] - concluído",
+    "Amanhã (05/12): 🐶 Zigo faz 3 meses [Pet/filhote] · 08:30–12:00 Seminários CTBMF on-line [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 3
   }
 }
