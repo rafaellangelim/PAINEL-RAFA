@@ -1,21 +1,30 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "04/12/2026, horário de Brasília",
+  "precisa": [
+    "Confirmar se a fatura do cartão C6 (vencida em 01/12) foi paga; se não, pagar ou parcelar pelo app. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: já vencido | Prioridade: ALTA]",
+    "Lentes de contato antes da consulta oftalmológica: se forem rígidas, suspender a partir de 06/12; se forem gelatinosas, a partir de 09/12. [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 06/12 ou 09/12 | Prioridade: ALTA]",
+    "Consulta oftalmológica com Dr. Rodrigo Yoshimoto, HOB L2 Sul, 11/12 às 08:00. [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 11/12 | Prioridade: MÉDIA]",
+    "Parcela 1/12 dona Edna, R$ 1.019,25, vence dia 10/12. Só lembrete; confirmar se é pessoal. [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 10/12 | Prioridade: MÉDIA]",
+    "Seminários CTBMF on-line (IOA, 29º módulo), sábado 05/12, 08:30–12:00. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 05/12 | Prioridade: MÉDIA]",
+    "Terapia na terça, 08/12, 11:00–12:00. [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 08/12 | Prioridade: MÉDIA]",
+    "Show Vintage Culture, sexta 11/12 às 22:00: organizar ida e ingresso. [Fonte: Google Agenda | Área: Social/lazer | Prazo: 11/12 | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Zigo faz 3 meses amanhã (05/12). [Fonte: Google Agenda | Área: Pet/filhote | Informativo]",
+    "Voo monitorado para São Paulo baixou de R$ 1.791 para R$ 1.618. [Fonte: Gmail/Google Viagens | Área: Social/lazer | Informativo]",
+    "Extrato da conta C6 disponível. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–12:00 - IOA CTBMF: Clínica de cirurgia oral (prática, manhã), Clínica IOA Brasília [Fellow/CTBMF]",
+    "14:00–18:00 - IOA CTBMF: Clínica de cirurgia oral (prática, tarde), Clínica IOA Brasília [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 3,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 3
   }
 }
