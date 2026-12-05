@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "05/12/2026, 07:15 (horário de Brasília)",
+  "precisa": [
+    "Suspender lente de contato para a consulta oftalmológica de 11/12 às 08:00 (Dr. Rodrigo Yoshimoto, HOB L2 Sul): lente rígida a partir de AMANHÃ, 06/12; gelatinosa a partir de 09/12. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 06/12 | Prioridade: ALTA]",
+    "Confirmar se a fatura do cartão C6 foi paga. O aviso de vencimento chegou em 01/12 e ainda não houve confirmação de pagamento. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: vencida em 01/12 | Prioridade: ALTA]",
+    "Pagar a parcela 1/12 da dona Edna, R$ 1.019,25 (total de R$ 12.231,00). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 10/12 | Prioridade: MÉDIA]",
+    "Terapia na terça, 08/12, das 11:00 às 12:00. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 08/12 | Prioridade: MÉDIA]",
+    "Show Vintage Culture na sexta, 11/12, a partir das 22:00. Conferir ingresso e transporte. [Fonte: Google Calendar | Área: Social/lazer | Prazo: 11/12 | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "O voo monitorado para São Paulo baixou de R$ 1.791 para R$ 1.618. [Fonte: Gmail - Google Voos | Área: Social/lazer | Informativo]",
+    "O extrato da conta C6 já está disponível. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Informativo]",
+    "Zigo faz 3 meses hoje (nasceu em 05/09/2026). [Fonte: Google Calendar | Área: Pet/filhote | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo: 🐶 Zigo faz 3 meses hoje! [Pet/filhote]",
+    "08:30–12:00 - IOA CTBMF: Seminários CTBMF, aula on-line do 29º módulo da especialização [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 1
   }
 }
