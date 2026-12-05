@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "05/12/2026, 13:15 (horário de Brasília)",
+  "precisa": [
+    "Suspender lentes de contato antes da consulta oftalmológica de 11/12: se rígida, parar a partir de amanhã 06/12 (5 dias antes); se gelatinosa, a partir de 09/12 (2 dias antes). [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 06/12 ou 09/12 | Prioridade: Alta]",
+    "Consulta oftalmológica - Dr. Rodrigo Yoshimoto, HOB L2 Sul, 11/12 às 08:00. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 11/12 | Prioridade: Média]",
+    "Parcela 1/12 dona Edna - R$ 1.019,25, vence 10/12 (total R$ 12.231,00). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 10/12 | Prioridade: Média]",
+    "Vacinar Zigo - V8 importada (3ª dose) em 12/12; reforço (4ª dose) previsto para 02/01/2027. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 12/12 | Prioridade: Média]",
+    "Voo monitorado Rio de Janeiro → São Paulo (10–13/02) caiu para R$ 1.618 (antes R$ 1.791): decidir se compra. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem prazo fixo | Prioridade: Baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Código de verificação de login da AO Foundation recebido hoje (05/12). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - 🐶 Zigo faz 3 meses hoje! [Pet/filhote]",
+    "Próximos dias: 08/12 11:00 Terapia [Saúde e bem-estar] · 11/12 08:00 Consulta oftalmológica [Saúde e bem-estar] · 11/12 22:00 Vintage Culture [Social/lazer] · 12/12 Vacina V8 do Zigo [Pet/filhote]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 2,
+    "Financeiro pessoal": 1,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 1
   }
 }
