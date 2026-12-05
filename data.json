@@ -1,21 +1,27 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "05/12/2026, 19:14 (horário de Brasília)",
+  "precisa": [
+    "Suspender lentes de contato antes da consulta oftalmológica de 11/12 (rígida: a partir de 06/12; gelatinosa: a partir de 09/12). [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 06/12 | Prioridade: ALTA]",
+    "Confirmar pagamento da fatura do cartão C6 (venceu 01/12; e-mail \"Sua fatura vence hoje\" ainda não lido, sem confirmação de pagamento). [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: vencida 01/12 | Prioridade: ALTA]",
+    "Pagar parcela 1/12 dona Edna - R$ 1.019,25 (total R$ 12.231,00). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 10/12 | Prioridade: MÉDIA]",
+    "Vacinar Zigo - V8 importada (3ª dose); reforço (4ª dose) previsto para 02/01/2027. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 12/12 | Prioridade: MÉDIA]",
+    "Decidir compra do voo Brasília–São Paulo (10/02–13/02, ida e volta): preço monitorado caiu de R$ 561 para R$ 477. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem prazo (preço pode mudar) | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Código de verificação de login da AO Foundation recebido hoje. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
+    "Zigo completa 3 meses hoje (05/12). [Fonte: Google Calendar | Área: Pet/filhote | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia inteiro - 🐶 Zigo faz 3 meses hoje! [Pet/filhote]",
+    "Próximos dias: Terapia 08/12 11:00 [Saúde]; Consulta oftalmológica 11/12 08:00, HOB L2 Sul [Saúde]; Vintage Culture 11/12 22:00 [Social/lazer]; Vacina Zigo 12/12 [Pet]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 2,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 1
   }
 }
