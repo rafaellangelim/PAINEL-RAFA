@@ -1,21 +1,23 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "06/12/2026, 19:15 (horário de Brasília)",
+  "precisa": [
+    "Conferir e pagar boleto de R$ 560,00 emitido por Debora Crystine Bardales da Cruz (C6 Bank) - confirmar se é despesa pessoal antes de pagar [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: 10/12/2026 | Prioridade: Alta]",
+    "Decidir sobre passagem Brasília → São Paulo (10–13/02/2027, ida e volta): preço monitorado caiu de R$ 561 para R$ 477 [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: enquanto o preço estiver baixo | Prioridade: Média]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Código de verificação de login da AO Foundation recebido - só informativo, sem ação [Fonte: Gmail | Área: Fellow/CTBMF]",
+    "Extrato da conta e avisos de transação do C6 Bank - só informativo [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Nenhum compromisso pessoal hoje (domingo, 06/12)"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
