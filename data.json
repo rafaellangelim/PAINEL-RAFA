@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "06/12/2026, 07:15 (horário de Brasília)",
+  "precisa": [
+    "Confirmar se a fatura do cartão de crédito C6 (vencimento 01/12) foi paga. O e-mail \"Sua fatura vence hoje\" continua não lido; se ainda estiver em aberto, pagar já para evitar juros. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: vencida em 01/12 | Prioridade: ALTA]",
+    "Voo monitorado Brasília → São Paulo (10/02 a 13/02, ida e volta, Gol): o preço caiu para R$ 477 (era R$ 561). Decidir se compra agora. [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo, o preço pode subir | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Código de verificação para entrar na AO Foundation. É só informativo e não pede nenhuma ação. [Fonte: Gmail/AO Foundation | Área: Fellow/CTBMF]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Domingo, 06/12: nenhum compromisso pessoal na agenda de hoje."
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
