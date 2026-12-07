@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "07/12/2026, 07:13 (horário de Brasília)",
+  "precisa": [
+    "Suspender lentes de contato antes da consulta oftalmológica de 11/12 às 8h (Dr. Rodrigo Yoshimoto, HOB L2 Sul): lente rígida já deveria estar suspensa desde 06/12; gelatinosa a partir de 09/12. [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 09/12 | Prioridade: Alta]",
+    "Parcela 1/12 dona Edna - R$ 1.019,25 (total R$ 12.231,00), vence 10/12. [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 10/12 | Prioridade: Alta]",
+    "Vacinar Zigo - V8 importada (3ª dose) em 12/12, sem horário definido; reforço (4ª dose) previsto para 02/01/2027. [Fonte: Google Agenda | Área: Pet/filhote | Prazo: 12/12 | Prioridade: Média]",
+    "Palestra online Blefaroplastia inferior (Dra. Carol Nicolela, Relocate Academy) em 14/12 às 20h: convite ainda sem link de acesso; conseguir o link antes. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: Média]",
+    "Voo monitorado Brasília-São Paulo (10 a 13/02/2027): preço subiu de R$ 477 para R$ 615; decidir se compra ou continua monitorando. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem prazo | Prioridade: Baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Terapia amanhã, 08/12, das 11h às 12h. [Fonte: Google Agenda | Área: Saúde e bem-estar | Informativo]",
+    "Show Vintage Culture em 11/12 às 22h. [Fonte: Google Agenda | Área: Social/lazer | Informativo]",
+    "Plantão Bucomaxilo de 14 a 20/12 registrado na agenda. [Fonte: Google Agenda | Área: Fellow/CTBMF | Informativo]",
+    "Código de verificação de login da AO Foundation recebido (05/12). [Fonte: Gmail | Área: Fellow/CTBMF | Informativo, sem ação]"
   ],
-  "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
-  ],
+  "agenda": [],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 1,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 3
   }
 }
