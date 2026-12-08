@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "08/12/2026, 07:14 (horário de Brasília)",
+  "precisa": [
+    "Decidir e comprar passagem para São Paulo (ida 10/02, volta 13/02/2027). Google Voos monitorando: Brasília→SP subiu de R$ 477 para R$ 615; Rio→SP caiu de R$ 1.833 para R$ 1.618. [Fonte: Gmail - Google Voos | Área: Social/lazer | Prazo: o quanto antes (preço oscilando) | Prioridade: média]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Códigos de verificação de login da AO Foundation (06 e 07/12). Login já feito, sem ação necessária. [Fonte: Gmail - AO Foundation | Área: Fellow/CTBMF | Informativo]",
+    "Neon: alerta sobre golpes de fim de ano. [Fonte: Gmail - Neon | Área: Financeiro pessoal | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "11:00–12:00 - Terapia [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
