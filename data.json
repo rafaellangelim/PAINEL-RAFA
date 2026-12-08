@@ -1,21 +1,24 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "08/12/2026, 13:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar ou agendar boleto de R$ 560,00 (PagSeguro) no app C6 Bank. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: 10/12/2026 | Prioridade: ALTA]",
+    "Decidir sobre o voo monitorado para São Paulo: o preço subiu para R$ 615 (era R$ 477); outro trecho monitorado caiu para R$ 1.618 (era R$ 1.833). [Fonte: Gmail - Google Voos | Área: Social/lazer | Prazo: sem data definida | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Terapia de hoje (11:00–12:00): horário já passou. O lembrete do Todoist \"TERAPIA\" pode ser marcado como concluído. [Fonte: Google Agenda + Todoist | Área: Saúde e bem-estar | Informativo]",
+    "C6 Bank: avisos de detalhes de transações no cartão/conta. [Fonte: Gmail | Área: Financeiro pessoal | Informativo, sem ação necessária]",
+    "Neon: alerta sobre golpes de fim de ano. [Fonte: Gmail | Área: Financeiro pessoal | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "11:00–12:00 - TERAPIA [Saúde e bem-estar] (já realizada)"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 0
   }
 }
