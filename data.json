@@ -1,21 +1,24 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "08/12/2026, 19:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar ou agendar boleto de R$ 560,00 (PagSeguro) que vence em 10/12 — confira se é conta pessoal ou da clínica antes de pagar. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: 10/12/2026 | Prioridade: Alta]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Lembrete Todoist \"TERAPIA\" — sessão marcada na agenda de hoje, 11:00–12:00. [Fonte: Gmail/Todoist | Área: Saúde e bem-estar | Informativo]",
+    "Alerta Google Voos: voo monitorado para São Paulo subiu de R$ 477 para R$ 615; outro trecho caiu de R$ 1.833 para R$ 1.618. [Fonte: Gmail/Google Travel | Área: Social/lazer | Informativo]",
+    "Newsletter AO CMF — novidades e próximos eventos da especialidade. [Fonte: Gmail/AO Foundation | Área: Fellow/CTBMF | Informativo]",
+    "Neon: aviso sobre golpes de fim de ano. [Fonte: Gmail/Neon | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "11:00–12:00 - TERAPIA [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
