@@ -1,21 +1,35 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "09/12/2026, 07:15 (horário de Brasília)",
+  "precisa": [
+    "Suspender a lente de contato gelatinosa a partir de HOJE (rígida: já deveria estar suspensa desde 06/12) para a consulta oftalmológica com Dr. Rodrigo Yoshimoto, 11/12 às 08:00, HOB L2 Sul [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: hoje, 09/12 | Prioridade: ALTA]",
+    "Pagar parcela 1/12 dona Edna - R$ 1.019,25 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 10/12 | Prioridade: ALTA]",
+    "Vacinar Zigo - V8 importada (3ª dose); reforço (4ª dose) previsto para 02/01/2027 [Fonte: Google Agenda | Área: Pet/filhote | Prazo: 12/12 | Prioridade: ALTA]",
+    "Pagar fatura Mercado Pago - R$ 1.176,20 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 14/12 | Prioridade: MÉDIA]",
+    "Pagar fatura do cartão C6 - R$ 3.163,57 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 15/12 | Prioridade: MÉDIA]",
+    "Aula online \"Feridas cirúrgicas\" - link será enviado no grupo antes do início [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 10/12, 20:00 | Prioridade: MÉDIA]",
+    "Organizar a semana para o Plantão Bucomaxilo (14 a 20/12) - horários não informados [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: MÉDIA]",
+    "Palestra online \"Blefaroplastia inferior\" (Dra. Carol Nicolela, Relocate Academy) - convite sem link de acesso; conseguir o link [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 14/12, 20:00 | Prioridade: BAIXA]",
+    "Terapia - sessão 15/12 às 11:00; o lembrete \"TERAPIA\" no Todoist está com data antiga (21/04/2026) e continua disparando, vale atualizar ou concluir [Fonte: Google Agenda + Gmail/Todoist | Área: Saúde e bem-estar | Prazo: 15/12 | Prioridade: BAIXA]",
+    "Show Vintage Culture - 11/12 às 22:00 [Fonte: Google Agenda | Área: Social/lazer | Prazo: 11/12 | Prioridade: BAIXA]",
+    "Voo monitorado para São Paulo: preço caiu para R$ 1.264 (era R$ 1.618); decidir se compra [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "AO Foundation - FACE AHEAD 2028 abriu chamada de ideias de sessões (call for science) [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF - newsletter com notícias e próximos eventos [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Google Flights - outros alertas de preço do voo para São Paulo (R$ 477 → R$ 615; R$ 1.833 → R$ 1.618) [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "Neon - alerta sobre golpes de fim de ano [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Nenhum compromisso pessoal na agenda de hoje (09/12)",
+    "Lembrete do dia: suspender a lente de contato gelatinosa (consulta oftalmológica em 11/12, 08:00) [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 3
   }
 }
