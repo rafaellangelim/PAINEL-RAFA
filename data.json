@@ -1,21 +1,39 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "09/12/2026, 13:15 (horário de Brasília)",
+  "precisa": [
+    "Suspender lente de contato antes da consulta oftalmológica de 11/12 (gelatinosa: a partir de HOJE, 2 dias antes; rígida: já deveria ter sido suspensa) [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: hoje, 09/12 | Prioridade: Alta]",
+    "Consulta oftalmológica - Dr. Rodrigo Yoshimoto, HOB L2 Sul, 11/12 às 08:00 [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 11/12 | Prioridade: Alta]",
+    "Vacinar Zigo - V8 importada (3ª dose); reforço (4ª dose) previsto para 02/01/2027 [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 12/12 | Prioridade: Alta]",
+    "Pagar fatura Mercado Pago - R$ 1.176,20 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 14/12 | Prioridade: Alta]",
+    "Pagar fatura do cartão C6 - R$ 3.163,57 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 15/12 | Prioridade: Alta]",
+    "Terapia - sessão 15/12 às 11:00 (lembrete Todoist 'TERAPIA' também ativo) [Fonte: Google Calendar + Gmail/Todoist | Área: Saúde e bem-estar | Prazo: 15/12 | Prioridade: Média]",
+    "Cirurgia em São Sebastião - 10/12, 16:30–18:00 (bloco pessoal; confirmar se é plantão/hospital) [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 10/12 | Prioridade: Média]",
+    "Aula online 'Feridas cirúrgicas' - 10/12 às 20:00 (link virá no grupo) [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 10/12 | Prioridade: Média]",
+    "Plantão Bucomaxilo - 14/12 a 20/12 (organizar cobertura/rotina da semana) [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: Média]",
+    "Palestra online 'Blefaroplastia inferior' (Dra. Carol Nicolela, Relocate Academy) - 14/12 às 20:00; link de acesso ainda não recebido [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: Baixa]",
+    "Vintage Culture - 11/12 às 22:00 [Fonte: Google Calendar | Área: Social/lazer | Prazo: 11/12 | Prioridade: Baixa]",
+    "Voo monitorado para São Paulo: preço caiu de R$ 1.618 para R$ 1.264 - decidir se compra [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo | Prioridade: Baixa]",
+    "Anuidade do Conselho Federal de Odontologia - boleto R$ 592,13 (DDA C6) [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: Baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "AO Foundation - 'Call for science' para sessões do FACE AHEAD 2028 (opcional enviar ideias) [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF - newsletter com novidades e próximos eventos [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Neon - alerta sobre golpes de fim de ano [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Nenhum compromisso pessoal na agenda de hoje (09/12)",
+    "Lembrete do dia: começar a suspender lente gelatinosa (consulta oftalmológica em 11/12)"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Nenhum rascunho novo nesta varredura (nenhum e-mail pessoal exigia resposta)",
+    "Pendente desde 01/10: rascunho 'Re: Problema com pagamento da assinatura BUCOMAX' (para Rafael) continua salvo e não enviado"
+  ],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 3,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 4
   }
 }
