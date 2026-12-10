@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "10/12/2026, 19:15 (horário de Brasília)",
+  "precisa": [
+    "Decidir compra do voo monitorado Rio de Janeiro → São Paulo (ida 10/02, volta 13/02) — preço caiu de R$ 1.833 para R$ 1.618. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: enquanto o preço estiver baixo | Prioridade: média]",
+    "TERAPIA — lembrete do Todoist em aberto (tarefa com data de 21/04/2026, ainda não concluída). Agendar/retomar sessão ou fechar a tarefa. [Fonte: Gmail - Todoist | Área: Saúde e bem-estar | Prazo: atrasado | Prioridade: média]",
+    "Anuidade do Conselho Federal de Odontologia — boleto de R$ 592,13 emitido, vence 31/03/2027. Programar pagamento. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Parcela 1/12 dona Edna (R$ 1.019,25) — Pix enviado hoje, 10/12. [Fonte: Google Calendar + Gmail C6 | Área: Financeiro pessoal | Resolvido]",
+    "Aviso Neon sobre golpes de fim de ano. [Fonte: Gmail - Neon | Área: Financeiro pessoal | Informativo, sem ação]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "09:00 - Parcela 1/12 dona Edna R$ 1.019,25 (já paga) [Financeiro pessoal]",
+    "16:30–18:00 - Cirurgia em São Sebastião [Fellow/CTBMF]",
+    "20:00–21:00 - Aula online: Feridas cirúrgicas (link virá no grupo) [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
