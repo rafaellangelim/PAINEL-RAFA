@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "11/12/2026, 19:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do Cartão C6 (pessoal) - R$ 3.163,57, vence 15/12/2026 (terça). Boleto disponível na Central de Boletos do app C6. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: 15/12/2026 | Prioridade: ALTA]",
+    "Avaliar compra do voo monitorado Rio de Janeiro → São Paulo (10/02 a 13/02/2027, ida e volta) - preço caiu de R$ 2.198 para R$ 1.834 no Google Voos. [Fonte: Gmail - Google Voos | Área: Social/lazer | Prazo: sem prazo fixo (preço pode voltar a subir) | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "C6 Bank oferece parcelamento da fatura do cartão - e-mail promocional, sem ação necessária (só considerar se quiser parcelar a fatura de 15/12). [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "22:00–00:15 - VINTAGE CULTURE [Social/lazer]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 2,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 0
   }
 }
