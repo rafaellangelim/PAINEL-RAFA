@@ -1,21 +1,31 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "11/12/2026, 07:15 (horário de Brasília)",
+  "precisa": [
+    "Vacinar Zigo - V8 importada (3ª dose) amanhã, 12/12; 4ª dose (reforço) prevista para 02/01/2027. [Fonte: Google Agenda | Área: Pet/filhote | Prazo: 12/12 | Prioridade: Alta]",
+    "Pagar fatura Mercado Pago - R$ 1.176,20. [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 14/12 | Prioridade: Alta]",
+    "Pagar fatura C6 (cartão) - R$ 3.163,57. [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 15/12 | Prioridade: Alta]",
+    "Pagar fatura Nubank - R$ 3.439,77. [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: Média]",
+    "Pagar fatura Inter - R$ 767,21. [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: Média]",
+    "Terapia - sessão 15/12, 11:00-12:00 (lembrete Todoist \"TERAPIA\" também pendente). [Fonte: Google Agenda + Todoist/Gmail | Área: Saúde e bem-estar | Prazo: 15/12 | Prioridade: Média]",
+    "Palestra online Relocate Academy - Blefaroplastia inferior (Dra. Carol Nicolela), 14/12 20:00; convite sem link de acesso, conferir o link antes. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: Média]",
+    "Preparar-se para o plantão Bucomaxilo 14 a 20/12 e plantão direto (dia e noite) 21 a 27/12. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: Alta]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Boleto CFO (anuidade Conselho Federal de Odontologia) R$ 592,13 emitido - vence só em 31/03/2027. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Informativo]",
+    "Google Voos: preço monitorado para São Paulo variando (R$ 477 → R$ 615; outro trecho R$ 1.618). [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "Anne em Belo Horizonte de 21/12 a 28/12. [Fonte: Google Agenda | Área: Família | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:00-09:00 - Consulta oftalmológica - Dr. Rodrigo Yoshimoto (HOB | L2 Sul) [Saúde e bem-estar]",
+    "22:00-00:15 - VINTAGE CULTURE [Social/lazer]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
-    "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Saúde e bem-estar": 2,
+    "Família": 1,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 5,
+    "Social/lazer": 2,
     "Fellow/CTBMF": 2
   }
 }
