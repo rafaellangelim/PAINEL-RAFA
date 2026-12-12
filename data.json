@@ -1,21 +1,37 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "12/12/2026, 13:15 (horário de Brasília)",
+  "precisa": [
+    "Vacinar Zigo - V8 importada (3ª dose). Reforço (4ª dose) previsto para 02/01/2027. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: hoje, 12/12 | Prioridade: ALTA]",
+    "Pagar fatura Mercado Pago - R$ 1.176,20. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 14/12 | Prioridade: ALTA]",
+    "Pagar fatura do cartão C6 - R$ 3.163,57 (boleto emitido em 11/12, chegou por e-mail). [Fonte: Gmail (C6 Bank) + Google Calendar | Área: Financeiro pessoal | Prazo: 15/12 | Prioridade: ALTA]",
+    "Pagar fatura Nubank - R$ 3.439,77. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: MÉDIA]",
+    "Pagar fatura Inter - R$ 767,21. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: MÉDIA]",
+    "Plantão Bucomaxilo de 14 a 20/12: organizar a semana. Ele coincide com a consulta oftalmológica (16/12) e o salão (17/12). [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: começa 14/12 | Prioridade: MÉDIA]",
+    "Palestra online Blefaroplastia inferior (Dra. Carol Nicolela, Relocate Academy), 14/12 às 20h: o convite não trouxe link de acesso, conseguir o link antes. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: MÉDIA]",
+    "Consulta oftalmológica com Dr. Rodrigo Yoshimoto, 16/12 às 10:45 (HOB L2 Sul, Brasília). [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 16/12 | Prioridade: MÉDIA]",
+    "Terapia, 15/12 às 11h. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 15/12 | Prioridade: BAIXA]",
+    "Salão, 17/12 das 9:30 às 13h (clínica já bloqueada). [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 17/12 | Prioridade: BAIXA]",
+    "Voo monitorado Rio de Janeiro → São Paulo (10 a 13/02): o preço caiu para R$ 1.336 (era R$ 1.639). Decidir se compra. [Fonte: Gmail (Google Flights) | Área: Social/lazer | Prazo: sem prazo, o preço pode mudar | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Show Vintage Culture, 11/12 das 22h às 00:15: já aconteceu. [Fonte: Google Calendar | Área: Social/lazer | Informativo]",
+    "C6 Bank: ofertas de parcelamento de fatura (11/12 e 12/12). É propaganda, não precisa fazer nada. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "Google Flights: o alerta anterior (R$ 1.834 em 11/12) foi substituído pelo preço novo de R$ 1.336. [Fonte: Gmail | Área: Social/lazer | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vacinar Zigo: V8 importada, 3ª dose [Pet/filhote]",
+    "Dia todo - Lembrete: fatura Mercado Pago vence em 2 dias (14/12), R$ 1.176,20 [Financeiro pessoal]",
+    "Madrugada (até 00:15) - Fim do show Vintage Culture, que começou ontem às 22h [Social/lazer]"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Nenhum rascunho novo nesta varredura: nenhum e-mail pessoal pendente pede resposta."
+  ],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 3,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
