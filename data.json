@@ -1,21 +1,25 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "12/12/2026, 19:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão Mercado Pago - R$ 1.176,20. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 14/12/2026 (segunda) | Prioridade: Alta]",
+    "Pagar fatura do cartão C6 (boleto emitido) - R$ 3.163,57. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: 15/12/2026 (terça) | Prioridade: Alta]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Show Vintage Culture - 11/12, 22:00 às 00:15 (realizado). [Fonte: Google Calendar | Área: Social/lazer | Informativo]",
+    "Google Flights: preço do voo monitorado Rio de Janeiro → São Paulo (10 a 13/02) caiu para R$ 1.336 ida e volta (antes R$ 1.639). [Fonte: Gmail | Área: Social/lazer | Informativo - avaliar se vale comprar]",
+    "Saúde Service: sistema temporariamente indisponível (12/12) e aviso de novo horário de atendimento e pagamentos no fim de ano. [Fonte: Gmail | Área: Saúde e bem-estar | Informativo]",
+    "C6 Bank: ofertas de parcelamento de fatura (promocional, sem ação necessária). [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Lembrete: Fatura Mercado Pago vence em 2 dias (14/12): R$ 1.176,20 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 3,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 0
   }
 }
