@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "13/12/2026, 13:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão C6 - R$ 3.163,57, vence em 15/12 (terça). Boleto já emitido. [Fonte: Gmail (C6 Bank) + Google Agenda | Área: Financeiro pessoal | Prazo: 15/12/2026 | Prioridade: ALTA]",
+    "Decidir sobre passagem Brasília → São Paulo (10–13/02, ida e volta): o preço monitorado subiu de R$ 535 para R$ 620. [Fonte: Gmail (Google Flights) | Área: Social/lazer | Prazo: sem prazo fixo, preço oscilando | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "C6 Bank - oferta de parcelamento de fatura com taxas reduzidas (promocional, sem ação necessária). [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Lembrete: Fatura C6 vence em 2 dias (15/12): R$ 3.163,57 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 0
   }
 }
