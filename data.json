@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "13/12/2026, 07:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão C6 (pessoal) - R$ 3.163,57, boleto já emitido. [Fonte: Gmail (C6 Bank) + Google Calendar | Área: Financeiro pessoal | Prazo: 15/12/2026 (terça) | Prioridade: ALTA]",
+    "Decidir sobre a passagem Rio de Janeiro → São Paulo (10 a 13/02/2027), preço monitorado caiu para R$ 1.336 (era R$ 1.639). [Fonte: Gmail (Google Flights) | Área: Social/lazer | Prazo: sem prazo fixo, o preço pode mudar | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "C6 Bank - ofertas de parcelamento da fatura (\"Taxas reduzidas\" e \"Precisa de ajuda com a fatura?\"). Apenas promocional, sem ação necessária. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia inteiro - Lembrete: fatura C6 vence em 2 dias (15/12), R$ 3.163,57 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 0
   }
 }
