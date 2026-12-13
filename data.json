@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "13/12/2026, 19:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Mercado Pago - R$ 1.176,20, vence AMANHÃ (14/12). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 14/12 | Prioridade: ALTA]",
+    "Pagar fatura do cartão C6 - R$ 3.163,57 (boleto já emitido), vence 15/12. [Fonte: Gmail (C6 Bank) + Google Calendar | Área: Financeiro pessoal | Prazo: 15/12 | Prioridade: ALTA]",
+    "Preparar-se para o Plantão Bucomaxilo, que começa amanhã e vai até 20/12 (horários não informados). [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 14/12 | Prioridade: MÉDIA]",
+    "Palestra online Blefaroplastia inferior (Dra. Carol Nicolela, Relocate Academy), 14/12 às 20h: o convite não tem link de acesso. Localizar o link e conferir se dá para assistir durante o plantão. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 14/12 20h | Prioridade: MÉDIA]",
+    "Pagar anuidade do Conselho Federal de Odontologia - R$ 592,13 (boleto emitido), vence 31/03/2027. [Fonte: Gmail (C6 Bank) | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Google Flights: o voo monitorado Brasília → São Paulo (10 a 13/02) subiu para R$ 620 (antes R$ 535). Rio → São Paulo no mesmo período caiu para R$ 1.834 (antes R$ 2.198). [Fonte: Gmail | Área: Social/lazer | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Lembrete: fatura C6 vence em 2 dias (15/12), R$ 3.163,57 [Financeiro pessoal]",
+    "Amanhã (14/12): fatura Mercado Pago vence, início do Plantão Bucomaxilo (14 a 20/12) e palestra online de Blefaroplastia às 20h [Financeiro pessoal / Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
