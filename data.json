@@ -1,21 +1,31 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "14/12/2026, 19:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Mercado Pago - R$ 1.176,20 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: HOJE 14/12 | Prioridade: ALTA] (nenhuma confirmação de pagamento encontrada no e-mail)",
+    "Pagar fatura cartão C6 - R$ 3.163,57 (boleto emitido em 11/12) [Fonte: Gmail C6 Bank + Google Calendar | Área: Financeiro pessoal | Prazo: 15/12 (amanhã) | Prioridade: ALTA]",
+    "Pagar fatura Nubank - R$ 3.439,77 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: MÉDIA]",
+    "Pagar fatura Inter - R$ 767,21 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: MÉDIA]",
+    "Terapia - amanhã 15/12, 11:00–12:00 [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 15/12 | Prioridade: MÉDIA]",
+    "Consulta oftalmológica - Dr. Rodrigo Yoshimoto, HOB L2 Sul, 16/12 às 10:45 [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 16/12 | Prioridade: MÉDIA]",
+    "Preparar-se para o Plantão Bucomaxilo direto (dia e noite) de 21 a 27/12 [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 21/12 | Prioridade: MÉDIA]",
+    "Decidir compra do voo monitorado para São Paulo (10–13/fev): BSB→SP subiu de R$ 535 para R$ 620; RJ→SP caiu para R$ 1.336 [Fonte: Gmail Google Flights | Área: Social/lazer | Prazo: sem prazo definido | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "C6 Bank - e-mails de oferta de parcelamento de fatura e antecipação de FGTS (promocionais, sem ação necessária) [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "C6 Macro Review - newsletter de economia #242 [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "Rascunhos antigos ainda salvos no Gmail (BUCOMAX de 01/10 e Kommo de set/2026) - nenhum rascunho novo criado nesta varredura [Fonte: Gmail | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura Mercado Pago R$ 1.176,20 [Financeiro pessoal]",
+    "20:00–21:00 - Palestra online \"Blefaroplastia inferior\" - Dra. Carol Nicolela (Relocate Academy); convite sem link de acesso [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
