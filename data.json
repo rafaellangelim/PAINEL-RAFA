@@ -1,21 +1,32 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "15/12/2026, 19:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão C6 - R$ 3.163,57 (se ainda não foi paga) [Fonte: Gmail C6 Bank + Agenda | Área: Financeiro pessoal | Prazo: HOJE 15/12 | Prioridade: ALTA]",
+    "Conflito amanhã: consulta oftalmológica com Dr. Rodrigo Yoshimoto às 10:45 (HOB L2 Sul) bate com atendimento na clínica das 10:20 às 10:50 - reorganizar horário ou deslocamento [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 16/12 | Prioridade: ALTA]",
+    "Pagar fatura Nubank - R$ 3.439,77 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: MÉDIA]",
+    "Pagar fatura Inter - R$ 767,21 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: MÉDIA]",
+    "Conflito 22/12: TERAPIA às 11:00 coincide com atendimento na clínica das 10:00 às 12:30 (e cai durante o plantão de 21 a 27/12) - remarcar a terapia ou o atendimento [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 22/12 | Prioridade: MÉDIA]",
+    "Preparar Plantão Bucomaxilo direto, dia e noite, de 21 a 27/12 - ainda há atendimentos marcados na agenda em 21, 22 e 23/12 [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: 21/12 | Prioridade: MÉDIA]",
+    "Voo monitorado para São Paulo (10 a 13/02) com preço subindo: Brasília→SP R$ 620 (era R$ 535); Rio→SP R$ 2.004 (era R$ 1.834) - decidir se compra [Fonte: Gmail Google Flights | Área: Social/lazer | Prazo: sem prazo definido | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "TERAPIA de hoje, 15/12, 11:00-12:00 - realizada conforme agenda [Fonte: Google Agenda/Todoist | Área: Saúde e bem-estar | Informativo]",
+    "MEI Digital (LGPD-2026-111): e-mail incluído na lista de bloqueio; baixa do MEI concluída em 21/07/2026 e quitada; ainda verificando outros serviços, dados Gov.br e o recibo da DASN-SIMEI. Vão responder no mesmo protocolo (obs.: o rodapé cita LGPD-2026-105). Por enquanto, só aguardar [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "AO CMF - newsletter de próximos eventos (Masters courses 23-24/07/2027) [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Salão marcado para 17/12, 08:30 (clínica bloqueada das 9h30 às 13h) [Fonte: Google Agenda | Área: Saúde e bem-estar | Informativo]",
+    "Anne em Belo Horizonte de 21 a 28/12 [Fonte: Google Agenda | Área: Família | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura C6 R$ 3.163,57 [Financeiro pessoal]",
+    "11:00-12:00 - TERAPIA [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
-    "Família": 0,
+    "Saúde e bem-estar": 4,
+    "Família": 1,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
