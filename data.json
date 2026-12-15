@@ -1,21 +1,32 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "15/12/2026, 13:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão C6 - R$ 3.163,57, VENCE HOJE (15/12). [Fonte: Gmail C6 Bank + Agenda | Área: Financeiro pessoal | Prazo: 15/12 | Prioridade: ALTA]",
+    "Consulta oftalmológica com Dr. Rodrigo Yoshimoto amanhã, 16/12 às 10:45, no HOB L2 Sul. Atenção: há paciente da clínica marcado 10:20–10:50 no mesmo horário de deslocamento. [Fonte: Agenda | Área: Saúde e bem-estar | Prazo: 16/12 | Prioridade: ALTA]",
+    "Pagar fatura Nubank - R$ 3.439,77 (vence 18/12). [Fonte: Agenda | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: MÉDIA]",
+    "Pagar fatura Inter - R$ 767,21 (vence 20/12). [Fonte: Agenda | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: MÉDIA]",
+    "Reagendar TERAPIA de 22/12 às 11:00 - cai no meio do Plantão Bucomaxilo (21 a 27/12) e conflita com consulta da clínica 10:00–12:30. [Fonte: Agenda | Área: Saúde e bem-estar | Prazo: até 19/12 | Prioridade: MÉDIA]",
+    "Organizar-se para o Plantão Bucomaxilo direto, dia e noite, de 21 a 27/12 (há pacientes da clínica marcados em 21 e 22/12). [Fonte: Agenda | Área: Fellow/CTBMF | Prazo: 21/12 | Prioridade: MÉDIA]",
+    "Conferir 4 boletos da INNOVAPHARMA, de R$ 599,99 cada (vencimentos 04/01, 03/02, 05/03 e 04/04), emitidos no C6 pessoal; confirmar se a compra é pessoal ou da clínica. [Fonte: Gmail C6 Bank | Área: Financeiro pessoal | Prazo: 04/01 | Prioridade: BAIXA]",
+    "Decidir sobre a passagem para São Paulo de 10 a 13/02: monitorado BSB→SP subiu de R$ 535 para R$ 620; RJ→SP R$ 1.410. [Fonte: Google Flights | Área: Social/lazer | Prazo: sem prazo fixo | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "TERAPIA de hoje às 11:00 (lembrete do Todoist e da Agenda) - horário já passou. [Fonte: Agenda/Todoist | Área: Saúde e bem-estar | Informativo]",
+    "C6 Bank \"Solução para sua fatura\" - oferta de parcelamento, sem ação. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "Anne em Belo Horizonte de 21 a 28/12. [Fonte: Agenda | Área: Família | Informativo]",
+    "Token Clicksign (Youhuul) para confirmar assinatura recebido às 09:22, válido por 4h - se a assinatura ainda não foi feita, será preciso pedir um novo token. [Fonte: Gmail | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura C6 R$ 3.163,57 [Financeiro pessoal]",
+    "11:00–12:00 - TERAPIA [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
-    "Família": 0,
+    "Saúde e bem-estar": 3,
+    "Família": 1,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 5,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
