@@ -1,21 +1,23 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "15/12/2026, 07:13 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão pessoal C6 (R$ 3.163,57) - VENCE HOJE. Fatura chegou por e-mail hoje às 05:52 (PDF protegido pelos 6 primeiros dígitos do CPF). [Fonte: Gmail C6 Bank + Google Calendar | Área: Financeiro pessoal | Prazo: 15/12/2026 | Prioridade: ALTA]",
+    "Decidir inscrição no curso AO CMF de manejo do trauma facial no Rio de Janeiro (abril/2027) - inscrições abertas com desconto antecipado. [Fonte: Gmail AO Foundation | Área: Fellow/CTBMF | Prazo: sem data definida | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Google Flights: preços monitorados para São Paulo (10–13/02) mudaram - Brasília→SP subiu para R$ 620 (era R$ 535); Rio→SP caiu para R$ 1.336. [Fonte: Gmail Google Flights | Área: Social/lazer | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura C6 R$ 3.163,57 [Financeiro pessoal]",
+    "11:00–12:00 - Terapia [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
