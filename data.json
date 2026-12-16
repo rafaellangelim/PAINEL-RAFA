@@ -1,21 +1,32 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "16/12/2026, 19:08 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Nubank - R$ 3.513,67, vence 18/12 (sexta). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: ALTA]",
+    "Confirmar pagamento da fatura do cartão C6 (pessoal) - R$ 3.163,57, venceu ontem 15/12; se não pagou, quitar ou parcelar pelo app hoje. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: vencida 15/12 | Prioridade: ALTA]",
+    "Conferir alerta de segurança: Conta Google 'recuperada' e novo login em Apple iPhone hoje (16/12, ~13:37). Se foi você, só terminar a configuração do iPhone; se não, revisar a conta imediatamente. [Fonte: Gmail - Google | Área: Pessoal (segurança da conta) | Prazo: hoje | Prioridade: ALTA]",
+    "TERAPIA - lembrete do Todoist (15/12) ainda em aberto: agendar/confirmar sessão. [Fonte: Gmail - Todoist | Área: Saúde e bem-estar | Prazo: esta semana | Prioridade: MÉDIA]",
+    "Voo monitorado Rio de Janeiro → São Paulo (10–13/02) caiu para R$ 1.813 (era R$ 2.004): decidir se compra agora. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem prazo fixo (preço oscila) | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Consulta oftalmológica com Dr. Rodrigo Yoshimoto (HOB L2 Sul) - hoje, 10:45. [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo]",
+    "MEI Digital - resposta ao pedido LGPD-2026-111: e-mail descadastrado, baixa do MEI consta concluída em 21/07/2026 e paga; verificação de cobranças, dados Gov.br e recibo DASN-SIMEI ainda em andamento - eles vão retornar no mesmo protocolo. [Fonte: Gmail | Área: Financeiro pessoal | Aguardando retorno, sem ação agora]",
+    "Pix de R$ 49,90 para Pet Center (15/12) - observação: saiu da conta C6 Empresas. [Fonte: Gmail - C6 | Área: Pet/filhote | Informativo]",
+    "CMTR Journal (AO Foundation): prazos de submissão das Special Issues de 2027 foram prorrogados. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Lembrete: Fatura Nubank vence em 2 dias (18/12): R$ 3.513,67 [Financeiro pessoal]",
+    "10:45–11:45 - Consulta oftalmológica - Dr. Rodrigo Yoshimoto (HOB L2 Sul, SGAS 607) [Saúde e bem-estar]"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Nenhum rascunho novo nesta varredura (nenhum e-mail pessoal pedia resposta).",
+    "Ainda salvo no Gmail desde 01/10: 'Re: Problema com pagamento da assinatura BUCOMAX' para Rafael - revisar e enviar ou descartar. [Fellow/CTBMF]"
+  ],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
