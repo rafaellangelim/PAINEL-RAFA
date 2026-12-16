@@ -1,21 +1,30 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "16/12/2026, 13:10 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Nubank - R$ 3.513,67 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 18/12 (quinta) | Prioridade: ALTA]",
+    "Confirmar se a fatura do cartão C6 (R$ 3.163,57) foi paga - venceu ontem, 15/12; o C6 mandou depois aviso de \"vence hoje\" e oferta de parcelamento [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: vencida em 15/12 | Prioridade: ALTA]",
+    "Pagar fatura Inter - R$ 767,21 [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: 20/12 (domingo) | Prioridade: MÉDIA]",
+    "Terapia - lembrete do Todoist em 15/12; agendar/confirmar a sessão [Fonte: Gmail - Todoist | Área: Saúde e bem-estar | Prazo: sem data | Prioridade: MÉDIA]",
+    "Salão amanhã, 17/12, das 8h30 às 13h [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 17/12 | Prioridade: BAIXA]",
+    "Voo monitorado Rio → São Paulo (10 a 13/02): preço subiu de R$ 1.834 para R$ 2.004; decidir se compra [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem data | Prioridade: BAIXA]",
+    "CMTR Journal (AO Foundation): prazos de submissão das edições especiais de 2027 foram prorrogados; avaliar se vai submeter artigo [Fonte: Gmail - CMTR | Área: Fellow/CTBMF | Prazo: ver e-mail | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Consulta oftalmológica com Dr. Rodrigo Yoshimoto (HOB L2 Sul), hoje às 10h45; o horário já passou [Fonte: Google Agenda | Área: Saúde e bem-estar | Informativo]",
+    "Pedido LGPD-2026-111 (MEI Digital): e-mail descadastrado; baixa do MEI concluída em 21/07 e paga. Eles ainda vão confirmar por escrito a exclusão dos dados, a credencial Gov.br e o recibo da DASN-SIMEI. Não precisa responder agora; só se chegar nova mensagem comercial [Fonte: Gmail | Área: Financeiro pessoal | Aguardando retorno]",
+    "Pix de R$ 49,90 para a Pet Center em 15/12 (compra do pet) [Fonte: Gmail - C6 | Área: Pet/filhote | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Lembrete: fatura Nubank vence em 2 dias (18/12), R$ 3.513,67 [Financeiro pessoal]",
+    "10:45–11:45 - Consulta oftalmológica, Dr. Rodrigo Yoshimoto (HOB L2 Sul) [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 3,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
