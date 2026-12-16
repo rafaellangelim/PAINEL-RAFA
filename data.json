@@ -1,21 +1,32 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "16/12/2026, 07:08 (horário de Brasília)",
+  "precisa": [
+    "Fatura do cartão pessoal C6 (R$ 3.163,57) venceu ontem, 15/12. Não achei e-mail confirmando o pagamento: confira no app e pague hoje se ainda estiver em aberto. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: hoje, 16/12 (venceu 15/12) | Prioridade: ALTA]",
+    "Conflito HOJE: a consulta oftalmológica com o Dr. Rodrigo Yoshimoto (HOB L2 Sul) começa às 10:45, mas há um atendimento na agenda das 10:20 às 10:50. Ajuste o horário ou o deslocamento para não perder a consulta. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: hoje, 10:45 | Prioridade: ALTA]",
+    "Fatura Nubank R$ 3.513,67 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: ALTA]",
+    "Fatura Inter R$ 767,21 [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: MÉDIA]",
+    "TERAPIA (22/12, 11:00–12:00) cai durante o Plantão Bucomaxilo (21 a 27/12, dia e noite) e em cima de um atendimento das 10:00 às 12:30. Remarque a sessão. Há também um lembrete 'TERAPIA' no Todoist. [Fonte: Google Calendar + Todoist | Área: Saúde e bem-estar | Prazo: até 21/12 | Prioridade: MÉDIA]",
+    "Plantão Bucomaxilo de 21 a 27/12 (dia e noite). Ainda há compromissos na agenda dos dias 21 e 22/12 que coincidem com o plantão: reorganize antes de começar. [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: até 20/12 | Prioridade: MÉDIA]",
+    "MEI Digital, protocolo LGPD-2026-111: o pedido foi registrado e o e-mail entrou na lista de bloqueio. Eles ainda vão confirmar o recibo da DASN-SIMEI de situação especial, as credenciais Gov.br e se há outras cobranças. Basta acompanhar a resposta; não envie senhas ou códigos. [Fonte: Gmail | Área: Financeiro pessoal | Prazo: aguardar retorno | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Pix de R$ 49,90 enviado à Pet Center em 15/12. [Fonte: Gmail/C6 | Área: Pet/filhote | Informativo]",
+    "Google Flights: o voo monitorado Rio de Janeiro → São Paulo (10 a 13/02) subiu para R$ 2.004 (antes R$ 1.834). [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "Revista CMTR (AO Foundation): o prazo de submissão para as edições especiais de 2027 foi prorrogado. É opcional. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Salão amanhã, 17/12, das 08:30 às 13:00 (clínica bloqueada das 9h30 às 13h). [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo]",
+    "Anne em Belo Horizonte de 21 a 28/12. [Fonte: Google Calendar | Área: Família | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo: lembrete da fatura Nubank (vence 18/12, R$ 3.513,67) [Financeiro pessoal]",
+    "10:45–11:45: Consulta oftalmológica com o Dr. Rodrigo Yoshimoto, HOB L2 Sul (SGAS II 607). Choca com o atendimento das 10:20–10:50. [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
-    "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Saúde e bem-estar": 3,
+    "Família": 1,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
