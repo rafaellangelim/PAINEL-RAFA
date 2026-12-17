@@ -1,21 +1,27 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "17/12/2026, 13:10 (horário de Brasília)",
+  "precisa": [
+    "Confirmar o pagamento da fatura do cartão C6 (R$ 3.163,57, venceu em 15/12). Não chegou nenhuma confirmação de pagamento, e o C6 mandou depois o e-mail \"Solução para sua fatura\" oferecendo parcelamento. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: vencida em 15/12 | Prioridade: ALTA]",
+    "Conferir o alerta de segurança do Google: a conta foi recuperada e houve um novo login em um iPhone em 16/12. Se foi você, não precisa fazer nada. Se não foi, revise a segurança da conta agora. [Fonte: Gmail/Google | Área: Segurança da conta pessoal | Prazo: hoje | Prioridade: ALTA]",
+    "Voo monitorado Rio de Janeiro → São Paulo (10 a 13/02) baixou para R$ 1.813 (antes R$ 2.004). Decidir se compra agora. [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo, o preço varia | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "MEI Digital (LGPD-2026-111): e-mail bloqueado para comunicações comerciais, baixa do MEI confirmada como concluída em 21/07/2026 e paga. Ainda estão verificando a credencial Gov.br e o recibo da DASN-SIMEI e vão responder pelo mesmo protocolo. [Fonte: Gmail | Área: Financeiro pessoal | Aguardando retorno, sem ação agora]",
+    "Pix de R$ 49,90 para a Pet Center em 15/12 (pago pela conta C6 Empresas). [Fonte: Gmail/C6 | Área: Pet/filhote | Informativo]",
+    "CMTR Journal: prorrogados os prazos de submissão para as edições especiais de 2027. [Fonte: Gmail/AO Foundation | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF: próximos eventos divulgados (Masters courses em 23–24/07/2027). [Fonte: Gmail/AO CMF | Área: Fellow/CTBMF | Informativo]",
+    "Salão realizado hoje, das 08:30 às 13:00. [Fonte: Google Calendar | Área: Saúde e bem-estar | Concluído]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–13:00 - Salão (concluído) [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
