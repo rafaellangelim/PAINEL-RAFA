@@ -1,21 +1,26 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "17/12/2026, 07:08 (horário de Brasília)",
+  "precisa": [
+    "Confirmar pagamento da fatura do cartão C6 pessoal (R$ 3.163,57, venceu 15/12) — nenhum comprovante de pagamento encontrado no e-mail; se não pagou, quitar hoje para evitar juros. [Fonte: Gmail/C6 Bank | Área: Financeiro pessoal | Prazo: vencido 15/12 | Prioridade: ALTA]",
+    "Conferir alerta de segurança da Conta Google: conta 'recuperada' e novo login em Apple iPhone em 16/12 às 13:37. Se não foi você, revisar e proteger a conta imediatamente. [Fonte: Gmail/Google | Área: Segurança da conta pessoal | Prazo: hoje | Prioridade: ALTA]",
+    "TERAPIA — lembrete do Todoist de 15/12 ainda pendente: agendar/confirmar sessão. [Fonte: Gmail/Todoist | Área: Saúde e bem-estar | Prazo: 15/12 (atrasado) | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "MEI Digital (LGPD-2026-111): e-mail descadastrado, baixa do MEI confirmada como concluída em 21/07/2026 e quitada; aguardando complemento sobre Gov.br e recibo da DASN-SIMEI — sem ação agora. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "Voo monitorado Rio → São Paulo (10–13/fev) caiu para R$ 1.813 (era R$ 2.004) — bom momento se for comprar. [Fonte: Google Flights | Área: Social/lazer | Informativo]",
+    "Compra de R$ 49,90 no Pet Center em 15/12 (paga via Pix). [Fonte: Gmail/C6 | Área: Pet/filhote | Informativo]",
+    "CMTR Journal: prazos de submissão das edições especiais de 2027 foram prorrogados. [Fonte: Gmail/AO Foundation | Área: Fellow/CTBMF | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "08:30–13:00 - Salão [Saúde e bem-estar]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
