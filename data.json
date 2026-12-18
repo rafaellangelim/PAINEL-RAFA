@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "18/12/2026, 07:08 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Nubank - R$ 3.513,67, vence HOJE (18/12). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: ALTA]",
+    "Confirmar se a fatura do cartão C6 (pessoal) de R$ 3.163,57, vencida em 15/12, foi paga - o C6 mandou 'Solução para sua fatura' no mesmo dia. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: imediato | Prioridade: ALTA]",
+    "Pagar fatura Inter - R$ 767,21, vence 20/12 (sábado; considere pagar até sexta 19/12). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: MÉDIA]",
+    "Saúde Service comunicou vazamento de dados (CPF, nome, dados bancários; senhas e cartões não afetados). Ativar autenticação em dois fatores na conta e ficar atenta a golpes por telefone/WhatsApp. [Fonte: Gmail - Saúde Service, 17/12 | Área: Saúde e bem-estar | Prazo: esta semana | Prioridade: MÉDIA]",
+    "Conferir alerta do Google: conta 'recuperada' e novo login em Apple iPhone em 16/12 às 13:37. Se não foi você, revisar segurança da conta imediatamente. [Fonte: Gmail - Google | Área: Segurança da conta pessoal | Prazo: hoje | Prioridade: ALTA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Pix de R$ 49,90 para Pet Center em 15/12 (compra para o Zigo, provavelmente). [Fonte: Gmail - C6 | Área: Pet/filhote | Informativo]",
+    "Google Flights: preços monitorados para São Paulo (10–13/02). Brasília→SP subiu para R$ 1.191; Rio→SP caiu para R$ 1.813. [Fonte: Gmail - Google Flights | Área: Social/lazer | Informativo]",
+    "Google: aviso sobre compartilhamento de faixa etária (Estatuto Digital da Criança e do Adolescente). [Fonte: Gmail - Google | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura Nubank R$ 3.513,67 [Financeiro pessoal]",
+    "Dia todo - Lembrete: fatura Inter vence em 2 dias (20/12), R$ 767,21 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 0
   }
 }
