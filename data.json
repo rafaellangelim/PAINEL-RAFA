@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "18/12/2026, 19:08 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Nubank R$ 3.513,67 - VENCE HOJE (18/12). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: ALTA]",
+    "Pagar fatura Inter R$ 767,21. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 (domingo, pagar até sexta/sábado) | Prioridade: ALTA]",
+    "Conflito de agenda: TERAPIA 22/12 às 11:00 sobrepõe atendimento das 10:00–12:30 no mesmo dia. Decidir qual remarcar. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: 21/12 | Prioridade: ALTA]",
+    "Saúde Service comunicou vazamento de dados (CPF, dados bancários/financeiros): ativar 2FA na conta e acompanhar extratos; desconfiar de contatos pedindo códigos ou pagamentos. [Fonte: Gmail | Área: Saúde e bem-estar | Prazo: esta semana | Prioridade: MÉDIA]",
+    "Preparar-se para o Plantão Bucomaxilo direto, dia e noite, de 21 a 27/12 (há atendimentos da clínica marcados em 21, 22 e 23/12 no mesmo período). [Fonte: Google Calendar | Área: Fellow/CTBMF | Prazo: 21/12 | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Fatura do cartão C6 (R$ 3.163,57) venceu em 15/12. Não há confirmação de pagamento no e-mail; vale conferir no app. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "Google Flights: o preço monitorado RJ/Brasília → São Paulo para 10–13/02 caiu para R$ 1.410 ida e volta. [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "Anne viaja para BH de 21 a 28/12. [Fonte: Google Calendar | Área: Família | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura Nubank R$ 3.513,67 [Financeiro pessoal]",
+    "Dia todo - Lembrete: fatura Inter R$ 767,21 vence em 20/12 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
-    "Família": 0,
+    "Saúde e bem-estar": 2,
+    "Família": 1,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
