@@ -1,21 +1,29 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "18/12/2026, 13:08 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura Nubank R$ 3.513,67 - vence HOJE (18/12). [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 18/12 | Prioridade: Alta]",
+    "Confirmar se a fatura do cartão C6 (R$ 3.163,57, vencimento 15/12) foi paga - o C6 enviou depois oferta de parcelamento ('Solução para sua fatura'). [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: imediato | Prioridade: Alta]",
+    "Pagar fatura Inter R$ 767,21. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: Alta]",
+    "Saúde Service comunicou vazamento de dados (CPF, nome, dados bancários possivelmente expostos; senhas e cartões não): ativar 2FA, acompanhar extratos e desconfiar de contatos pedindo pagamento ou códigos. [Fonte: Gmail - Saúde Service | Área: Saúde e bem-estar | Prazo: esta semana | Prioridade: Média]",
+    "Voos monitorados para São Paulo (10–13/fev): Brasília–SP caiu para R$ 1.191; Rio–SP em R$ 1.813 - decidir se compra. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem data | Prioridade: Baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "MEI Digital respondeu o pedido LGPD (protocolo LGPD-2026-111): e-mail bloqueado para marketing, baixa do MEI concluída em 21/07 e paga; ainda vão confirmar por escrito a verificação de cobranças, Gov.br e recibo da DASN-SIMEI. Aguardar retorno. [Fonte: Gmail | Área: Financeiro pessoal | Informativo]",
+    "CMTR Journal (AO Foundation) prorrogou os prazos de submissão das edições especiais de 2027. [Fonte: Gmail | Área: Fellow/CTBMF | Informativo]",
+    "Pix de R$ 49,90 para Pet Center (15/12) registrado. [Fonte: Gmail - C6 | Área: Pet/filhote | Informativo]",
+    "Conta Google recuperada e novo login em iPhone (16/12) - se foi você, nada a fazer. [Fonte: Gmail - Google | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura Nubank R$ 3.513,67 [Financeiro pessoal]",
+    "Dia todo - Lembrete: fatura Inter R$ 767,21 vence em 20/12 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
