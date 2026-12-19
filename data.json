@@ -1,21 +1,23 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "19/12/2026, 13:08 (horário de Brasília)",
+  "precisa": [
+    "Confirmar se a fatura do cartão pessoal C6 (R$ 3.163,57) foi paga - venceu em 15/12; se não, pagar ou parcelar pelo app para evitar juros. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: vencida 15/12 | Prioridade: ALTA]",
+    "Saúde Service informou vazamento de dados (12/12) com possível exposição de CPF, nome e dados bancários: ativar 2FA na conta, acompanhar extratos e desconfiar de contatos pedindo códigos/pagamentos. [Fonte: Gmail - Saúde Service | Área: Financeiro pessoal | Prazo: o quanto antes | Prioridade: MÉDIA]",
+    "Passagem monitorada Brasília → São Paulo (10 a 13/02) caiu de R$ 1.191 para R$ 688 (Gol, 06:25) - decidir se compra. Rio → São Paulo, mesmas datas, está em R$ 1.410. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: enquanto o preço estiver baixo | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "C6 Bank - alerta sobre golpes em compras de fim de ano. [Fonte: Gmail | Área: Financeiro pessoal | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Nenhum compromisso na agenda hoje (19/12)."
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 0
   }
 }
