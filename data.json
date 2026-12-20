@@ -1,21 +1,28 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "20/12/2026, 13:08 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão Inter de R$ 767,21, que vence HOJE (20/12). [Fonte: Google Agenda | Área: Financeiro pessoal | Prazo: hoje, 20/12 | Prioridade: ALTA]",
+    "Conferir se a fatura do cartão C6 (pessoal) de R$ 3.163,57 foi paga. Venceu em 15/12 e não encontrei e-mail de confirmação do pagamento. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: já vencida | Prioridade: ALTA]",
+    "Preparar-se para o Plantão de Bucomaxilo, direto, dia e noite, de 21 a 27/12. Atenção: há consultas da clínica marcadas em 21, 22 e 23/12 nesses dias, então vale remanejar. [Fonte: Google Agenda | Área: Fellow/CTBMF | Prazo: amanhã, 21/12 | Prioridade: ALTA]",
+    "A TERAPIA de 22/12, às 11h, cai no meio do plantão e coincide com uma consulta das 10h às 12h30. Decidir se mantém ou remarca. [Fonte: Google Agenda | Área: Saúde e bem-estar | Prazo: 22/12 | Prioridade: MÉDIA]",
+    "Saúde Service avisou de um incidente de segurança em 12/12, com possível exposição de CPF, dados bancários e financeiros. Ativar a verificação em duas etapas (2FA), acompanhar as movimentações e desconfiar de contatos que peçam códigos ou pagamentos. [Fonte: Gmail - Saúde Service | Área: Financeiro pessoal | Prazo: esta semana | Prioridade: MÉDIA]",
+    "Voo monitorado para São Paulo, de 10 a 13/02: a ida e volta saindo do Rio caiu de R$ 2.139 para R$ 1.550. Decidir se compra. [Fonte: Gmail - Google Flights | Área: Social/lazer | Prazo: sem prazo, o preço oscila | Prioridade: BAIXA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Anne vai para Belo Horizonte de 21 a 28/12. [Fonte: Google Agenda | Área: Família | Informativo]",
+    "Aviso do C6 Bank sobre golpes comuns nas compras de fim de ano. [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia inteiro: vencimento da fatura Inter, R$ 767,21 [Financeiro pessoal]",
+    "Amanhã (21/12): começa o Plantão de Bucomaxilo, que vai até 27/12 [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
-    "Família": 0,
+    "Saúde e bem-estar": 1,
+    "Família": 1,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 4,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
