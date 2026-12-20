@@ -1,21 +1,22 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "20/12/2026, 19:10 (horário de Brasília)",
+  "precisa": [
+    "URGENTE: Fatura do cartão de crédito C6 Bank (dezembro) em atraso desde 15/12/2026 — risco de bloqueio do cartão em até 48h. Pagar ou negociar pelo app C6 (se já pagou, desconsiderar; processamento leva até 3 dias). Confirmar se é o cartão pessoal. [Fonte: Gmail - C6 Bank, 20/12 16:29 | Área: Financeiro pessoal | Prazo: até 22/12 | Prioridade: Alta]",
+    "Fatura Inter R$ 767,21 vence HOJE (20/12). Confirmar pagamento. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12 | Prioridade: Alta]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Voo monitorado Rio de Janeiro → São Paulo (10–13/fev/2027) caiu para R$ 1.550 (antes R$ 2.139). Avaliar compra se a viagem estiver confirmada. [Fonte: Gmail - Google Flights, 19/12 | Área: Social/lazer | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Vence hoje: fatura Inter R$ 767,21 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 2,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 0
   }
 }
