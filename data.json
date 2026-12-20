@@ -1,21 +1,24 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "20/12/2026, 07:10 (horário de Brasília)",
+  "precisa": [
+    "Pagar fatura do cartão Inter - R$ 767,21 - VENCE HOJE. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 20/12/2026 | Prioridade: ALTA]",
+    "Passagem Rio de Janeiro → São Paulo (10 a 13/02/2027): o preço monitorado caiu de R$ 2.139 para R$ 1.550 ida e volta. Decidir se compra agora. [Fonte: Gmail - Google Voos | Área: Social/lazer | Prazo: sem prazo fixo, o preço pode subir | Prioridade: MÉDIA]",
+    "Saúde Service informou um vazamento de dados cadastrais (CPF, dados bancários) em 12/12. Ativar a verificação em duas etapas (2FA), acompanhar as movimentações e desconfiar de contatos que peçam código ou pagamento. [Fonte: Gmail - Saúde Service | Área: Financeiro pessoal | Prazo: o quanto antes | Prioridade: MÉDIA]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Google Voos: alertas de preço anteriores (17 e 18/12) da rota para São Paulo, já substituídos pelo alerta de 19/12. [Fonte: Gmail | Área: Social/lazer | Informativo]",
+    "C6 Bank: aviso sobre golpes comuns no fim de ano. [Fonte: Gmail | Área: Financeiro pessoal | Informativo, sem ação]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia inteiro - Vence hoje: fatura Inter R$ 767,21 [Financeiro pessoal]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
     "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Financeiro pessoal": 3,
+    "Social/lazer": 2,
+    "Fellow/CTBMF": 0
   }
 }
