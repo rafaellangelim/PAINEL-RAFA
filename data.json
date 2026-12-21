@@ -1,21 +1,24 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "21/12/2026, 07:10 (horário de Brasília)",
+  "precisa": [
+    "URGENTE - Pagar fatura do cartão de crédito pessoal C6 Bank de dezembro (R$ 3.163,57, venceu em 15/12/2026). Está em atraso e o C6 avisou em 20/12 que o cartão pode ser bloqueado em 48h (até ~22/12). Pagar ou parcelar pelo app. Se já pagou, ignorar (processamento leva até 3 dias). [Fonte: Gmail - C6 Bank | Área: Financeiro pessoal | Prazo: hoje, 21/12 | Prioridade: Alta]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Pix de R$ 49,90 para Pet Center em 15/12 - compra pet já paga. [Fonte: Gmail - C6 | Área: Pet/filhote | Informativo]",
+    "Google Flights: voo monitorado Rio de Janeiro → São Paulo (10–13/02/2027) subiu de R$ 1.550 para R$ 1.777 em 21/12. Só acompanhamento de preço, nada a fazer agora. [Fonte: Gmail - Google Flights | Área: Social/lazer | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Plantão Bucomaxilo (direto, dia e noite, de 21 a 27/12) [Fellow/CTBMF]",
+    "06:00–12:00 - Cirurgia no Hospital Alvorada [Fellow/CTBMF]",
+    "Dia todo - Anne em BH (de 21 a 28/12) [Família]"
   ],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
-    "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Família": 1,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
