@@ -1,21 +1,29 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "22/12/2026, 13:09 (horário de Brasília)",
+  "precisa": [
+    "Conferir a fatura de dezembro do cartão pessoal no app do banco. [Fonte: Gmail, e-mail do banco de 20/12 | Área: Financeiro pessoal | Prazo: hoje | Prioridade: alta]",
+    "Zigo: vacina V8, 4ª dose (reforço). Falta definir o horário. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 02/01/2027 | Prioridade: média]",
+    "Ver se remarca o compromisso pessoal das 11:00 de hoje, que consta como cancelado. [Fonte: Google Calendar | Área: Saúde e bem-estar | Prazo: sem prazo | Prioridade: baixa]",
+    "Boleto do Conselho Federal de Odontologia: confirmar se é pessoal ou da clínica e programar o pagamento. [Fonte: Gmail, 09/12 | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Baixa do MEI: a empresa respondeu ao seu pedido e vai enviar uma complementação. Por ora, só aguardar. [Fonte: Gmail, 15/12 | Área: Financeiro pessoal | Informativo]",
+    "Alerta de preço do voo monitorado para São Paulo: subiu no último aviso. [Fonte: Google Flights, 21/12 | Área: Social/lazer | Informativo]",
+    "Revista CMTR (AO CMF) prorrogou a submissão de artigos: cirurgia ortofacial até 31/03/2027 e IA em cirurgia craniomaxilofacial até 30/06/2027. [Fonte: Gmail, 16/12 | Área: Fellow/CTBMF | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Plantão Bucomaxilo, de 21/12 a 27/12 (em andamento) [Fellow/CTBMF]",
+    "11:00–12:00 - Compromisso pessoal (cancelado) [Saúde e bem-estar]"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Rascunho antigo, de 01/10, sobre a assinatura BUCOMAX: revisar se ainda faz sentido ou apagar. Nenhum rascunho novo nesta varredura. [Fonte: Gmail | Área: Fellow/CTBMF]"
+  ],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 1,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
