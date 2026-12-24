@@ -1,21 +1,25 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "24/12/2026, 13:09 (horário de Brasília)",
+  "precisa": [
+    "Regularizar a fatura de dezembro do cartão pessoal - detalhes no e-mail do banco de 22/12. [Fonte: Gmail | Área: Financeiro pessoal | Prazo: vencida, resolver hoje | Prioridade: alta]",
+    "Pagar ou agendar o boleto da formação em CTBMF - detalhes no e-mail do banco de 23/12. [Fonte: Gmail | Área: Fellow/CTBMF | Prazo: 25/12 (feriado) | Prioridade: alta]",
+    "Vacina do Zigo: V8 importada, 4ª dose (reforço) - ainda sem horário na agenda. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 02/01/2027 | Prioridade: média]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Alerta de preço dos voos monitorados para São Paulo em fevereiro. [Fonte: Gmail | Área: Social/lazer | Informativo, sem ação necessária]",
+    "Próximo compromisso pessoal de saúde já está na agenda da semana que vem. [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo, sem ação necessária]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "16:00–17:00 - Unha [Saúde e bem-estar]",
+    "Plantão Bucomaxilo - de 21/12 a 27/12 (em andamento) [Fellow/CTBMF]"
   ],
   "rascunhos": [],
   "areas": {
-    "Saúde e bem-estar": 0,
+    "Saúde e bem-estar": 2,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 1,
+    "Social/lazer": 1,
     "Fellow/CTBMF": 2
   }
 }
