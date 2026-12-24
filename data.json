@@ -1,21 +1,32 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "24/12/2026, 07:09 (horário de Brasília)",
+  "precisa": [
+    "URGENTE: resolver o cartão pessoal no app do banco (detalhes no Gmail). Nenhuma confirmação chegou por e-mail até agora. [Fonte: Gmail, e-mail do banco de 22/12 | Área: Financeiro pessoal | Prazo: hoje, 24/12 | Prioridade: alta]",
+    "Pagar ou agendar hoje o boleto do IOA; o vencimento é amanhã, feriado de Natal (detalhes no Gmail). [Fonte: Gmail, e-mail do banco de 23/12 | Área: Fellow/CTBMF | Prazo: 25/12/2026 | Prioridade: alta]",
+    "Zigo: vacina V8, 4ª dose (reforço). Falta definir o horário. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 02/01/2027 | Prioridade: média]",
+    "Parcela mensal com lembrete na agenda: confirmar se é pessoal e programar o pagamento. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 10/01/2027 | Prioridade: média]",
+    "Boleto do Conselho Federal de Odontologia: confirmar se é pessoal ou da clínica e programar o pagamento. [Fonte: Gmail, 09/12 | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: baixa]",
+    "Decidir sobre os voos monitorados para São Paulo em fevereiro: a opção saindo do Rio baixou em 23/12; a saindo de Brasília subiu em 22/12. [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo | Prioridade: baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Compromisso pessoal em 29/12, às 11:00. [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo]",
+    "Fellow Relocate: encontro online mensal em 19/01/2027, às 14:00. [Fonte: Google Calendar | Área: Fellow/CTBMF | Informativo]",
+    "Próximo plantão Bucomaxilo: 25/01 a 31/01/2027. [Fonte: Google Calendar | Área: Fellow/CTBMF | Informativo]",
+    "AO CMF: chamada de artigos sobre ATM da revista CMTR encerra em 31/12/2026; curso Manejo do Trauma Facial no Rio em 16 e 17/04/2027. [Fonte: Gmail, 15/12 | Área: Fellow/CTBMF | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Dia todo - Plantão Bucomaxilo, de 21/12 a 27/12 (em andamento) [Fellow/CTBMF]",
+    "16:00–17:00 - Compromisso pessoal (unha) [Saúde e bem-estar]"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Nenhum rascunho novo. Continua salvo o de 01/10 sobre a assinatura BUCOMAX: revisar ou apagar. [Fonte: Gmail | Área: Fellow/CTBMF]"
+  ],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 3,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
