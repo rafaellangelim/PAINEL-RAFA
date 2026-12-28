@@ -1,21 +1,23 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "28/12/2026, 13:10 (horário de Brasília)",
+  "precisa": [
+    "Conferir se o boleto que parece ser de curso/formação foi pago: venceu no feriado de 25/12, então hoje deve ser o último dia sem encargos. [Fonte: Gmail | Área: Fellow/CTBMF | Prazo: hoje, 28/12 | Prioridade: Alta]",
+    "Conferir o cartão pessoal no app do banco (detalhes no e-mail). [Fonte: Gmail | Área: Financeiro pessoal | Prazo: hoje, 28/12 | Prioridade: Alta]",
+    "Vacinar o Zigo: V8 importada, 4ª dose (reforço). Sem horário marcado na agenda. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 02/01/2027 | Prioridade: Média]",
+    "Pagar a anuidade do conselho profissional. [Fonte: Gmail | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: Baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Plantão de Bucomaxilo de 21/12 a 27/12 encerrado na agenda. [Fonte: Google Calendar | Área: Fellow/CTBMF | Informativo]",
+    "Alerta de preço: o voo monitorado Brasília–São Paulo de fevereiro subiu. [Fonte: Google Flights | Área: Social/lazer | Informativo]"
   ],
-  "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
-  ],
+  "agenda": [],
   "rascunhos": [],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 2,
     "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Fellow/CTBMF": 1
   }
 }
