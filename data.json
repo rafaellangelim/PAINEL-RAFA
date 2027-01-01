@@ -1,21 +1,33 @@
 {
-  "updatedAt": "19/09/2026, 11:30 (horário de Brasília)",
-  "precisa": [],
+  "updatedAt": "01/01/2027, 07:10 (horário de Brasília)",
+  "precisa": [
+    "Zigo: vacina V8, 4ª dose (reforço), é amanhã e está sem horário na agenda. Confirmar se a clínica veterinária abre no sábado após o feriado. [Fonte: Google Calendar | Área: Pet/filhote | Prazo: 02/01/2027 | Prioridade: alta]",
+    "Boleto da formação em CTBMF, de 25/12: não encontrei confirmação de pagamento por e-mail; conferir no app do banco. [Fonte: Gmail, 23/12 | Área: Fellow/CTBMF | Prazo: o quanto antes | Prioridade: alta]",
+    "Faturas de cartão de 14/12, 18/12 e 20/12: não encontrei comprovantes de pagamento por e-mail; conferir nos apps. [Fonte: Google Calendar e Gmail | Área: Financeiro pessoal | Prazo: o quanto antes | Prioridade: alta]",
+    "Cartão pessoal: o banco pediu que a dúvida enviada em 29/12 seja aberta pelo chat do app. [Fonte: Gmail, 29/12 | Área: Financeiro pessoal | Prazo: antes do fechamento da fatura de janeiro | Prioridade: alta]",
+    "Pedido de privacidade: ler a resposta de 30/12, consultar um contador sobre a pendência apontada e revisar o rascunho de resposta. [Fonte: Gmail, 30/12 | Área: Financeiro pessoal | Prazo: primeira semana de janeiro (sugestão) | Prioridade: alta]",
+    "Parcela mensal com lembrete na agenda: confirmar se é pessoal e programar o pagamento. [Fonte: Google Calendar | Área: Financeiro pessoal | Prazo: 10/01/2027 | Prioridade: média]",
+    "Anuidade do conselho profissional: programar o pagamento. [Fonte: varredura anterior (Gmail, 09/12) | Área: Financeiro pessoal | Prazo: 31/03/2027 | Prioridade: baixa]",
+    "Decidir sobre os voos monitorados para São Paulo em fevereiro; último aviso de preço em 31/12. [Fonte: Gmail/Google Flights | Área: Social/lazer | Prazo: sem prazo (preço pode mudar) | Prioridade: baixa]"
+  ],
   "resolvidos": [
-    "Masterclass \"Feminização facial - Paciente Sulamita\" (Circle.so) - presença confirmada e aula realizada hoje, 19/09, das 8:45 às 14:00. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]",
-    "Atualização de conteúdo da masterclass \"Feminização facial - Paciente Sulamita\" no Circle.so. [Fonte: Circle.so | Área: Fellow/CTBMF | Informativo, sem ação necessária]"
+    "Nenhum e-mail pessoal novo desde a varredura de 31/12 à noite. [Fonte: Gmail | Informativo]",
+    "Próximo compromisso pessoal: 05/01/2027, às 11:00. [Fonte: Google Calendar | Área: Saúde e bem-estar | Informativo]",
+    "Zigo faz 4 meses em 05/01/2027. [Fonte: Google Calendar | Área: Pet/filhote | Informativo]"
   ],
   "agenda": [
-    "08:45–14:00 - Masterclass ao vivo \"Feminização facial - Paciente Sulamita\" (Circle.so/YouTube) [Fellow/CTBMF]",
-    "Plantão hospitalar - evento de 14/09 a 21/09 (em andamento) [Fellow/CTBMF]"
+    "Nenhum compromisso pessoal na agenda hoje (01/01, feriado)"
   ],
-  "rascunhos": [],
+  "rascunhos": [
+    "Resposta ao pedido de privacidade, salva no Gmail em 31/12, não enviada. [Área: Financeiro pessoal]",
+    "Rascunho antigo (01/10) sobre a assinatura de um curso da especialidade, não enviado; revisar se ainda faz sentido ou apagar. [Área: Fellow/CTBMF]"
+  ],
   "areas": {
     "Saúde e bem-estar": 0,
     "Família": 0,
-    "Pet/filhote": 0,
-    "Financeiro pessoal": 0,
-    "Social/lazer": 0,
-    "Fellow/CTBMF": 2
+    "Pet/filhote": 1,
+    "Financeiro pessoal": 5,
+    "Social/lazer": 1,
+    "Fellow/CTBMF": 1
   }
 }
